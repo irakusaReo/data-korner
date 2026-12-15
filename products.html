@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data Kona · Products</title>
+<meta name="claude:search" content="The Data Kona products page, a catalogue of Home and Enterprise data products for customer service agents. Filter cards by segment, search, and open a product to see its overview, set-up steps, known issues and open incidents. Looks like a product knowledge base on a green intranet.">
+<link rel="stylesheet" href="css/dira-kona.css">
+<link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.3 6.5 20.2l1-6.2L3 9.6l6.2-.9z"/></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="m3 8 9 5 9-5M12 13v8"/></symbol>
+  <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3M12 17h.01"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></symbol>
+  <symbol id="i-pulse" viewBox="0 0 24 24"><path d="M22 12h-4l-3 8L9 4l-3 8H2"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></symbol>
+  <symbol id="i-filter" viewBox="0 0 24 24"><path d="M3 5h18M6 12h12M10 19h4"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></symbol>
+  <symbol id="i-news" viewBox="0 0 24 24"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8M15 18h-5M10 6h8v4h-8z"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8M8 13h5"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></symbol>
+  <symbol id="i-thumb" viewBox="0 0 24 24"><path d="M7 10v12M15 5.9 14 10h5.8a2 2 0 0 1 1.9 2.6l-2.3 7A2 2 0 0 1 17.5 21H7V10l4-8a3 3 0 0 1 4 3.9z"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0zM12 9v4M12 17h.01"/></symbol>
+  <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 0 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 0 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 0 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 0 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></symbol>
+  <symbol id="i-ext" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-upload" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M17 8l-5-5-5 5M12 3v12"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 17v5M9 3h6l-1 7 4 3v2H6v-2l4-3z"/></symbol>
+  <symbol id="i-chev-r" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+  <symbol id="i-chev-l" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+  <symbol id="i-chev-d" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-wifi" viewBox="0 0 24 24"><path d="M5 12.6a10 10 0 0 1 14 0M1.4 9a15 15 0 0 1 21.2 0M8.5 16.4a5 5 0 0 1 7 0M12 20h.01"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></symbol>
+  <symbol id="i-server" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="7" rx="2"/><rect x="3" y="14" width="18" height="7" rx="2"/><path d="M7 6.5h.01M7 17.5h.01"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18M8 17V11M13 17V7M18 17v-4"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v1"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></symbol>
+  <symbol id="i-building" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="1"/><path d="M9 22v-4h6v4M8 6h.01M12 6h.01M16 6h.01M8 10h.01M12 10h.01M16 10h.01M8 14h.01M12 14h.01M16 14h.01"/></symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M21 12a9 9 0 0 1-15.5 6.3L3 16M3 12a9 9 0 0 1 15.5-6.3L21 8M21 3v5h-5M3 21v-5h5"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+</svg>
+
+
+<!-- SharePoint suite bar: not part of the redesign, kept so the page reads in context -->
+<div class="suite" aria-label="SharePoint suite bar">
+  <div class="suite__waffle" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+  <div class="suite__logo">S</div>
+  <div class="suite__search"><svg class="i"><use href="#i-search"/></svg>Search this site</div>
+  <div class="suite__right"><svg class="i"><use href="#i-gear"/></svg><svg class="i"><use href="#i-help"/></svg><div class="avatar">AO</div></div>
+</div>
+
+<div class="page">
+
+<header class="site-head">
+  <div class="container site-head__row">
+    <a class="dk-logo" href="index.html" aria-label="Data Kona home">DK</a>
+    <div>
+      <div class="site-head__name">Data Kona</div>
+      <div class="site-head__sub">Your data support hub</div>
+    </div>
+    <a class="site-head__fav" href="#"><svg class="i"><use href="#i-star"/></svg><span>Add to favourites</span></a>
+  </div>
+</header>
+<nav class="site-nav" aria-label="Data Kona">
+  <div class="container site-nav__row">
+    <div class="site-nav__label">DATA KONA</div>
+    <div class="site-nav__links">
+      <a href="index.html">Home</a>
+      <a href="products.html" aria-current="page">Products</a>
+      <a href="find-a-solution.html">Find a solution</a>
+      <a href="incidents.html">Incidents</a>
+      <a href="system-links.html">System links</a>
+      <a href="tl-schedule.html">TL schedule</a>
+      <a href="documents.html">Documents</a>
+      <a href="feedback.html">Feedback</a>
+    </div>
+  </div>
+</nav>
+
+<main>
+<section class="page-hero">
+  <div class="container">
+    <div class="crumbs"><a href="index.html">Home</a><svg class="i"><use href="#i-chev-r"/></svg><span>Products</span></div>
+    <div class="page-hero__grid">
+      <div>
+        <div class="eyebrow">Product knowledge hub</div>
+        <h1 class="display-md">Every data product, from the home to the enterprise</h1>
+        <p class="lead">Find a product, check who it’s for, how it’s set up and what usually goes wrong, before you put the customer on hold.</p>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat"><b>7</b><span>products documented</span></div>
+        <div class="hero-stat"><b>3</b><span>Home products</span></div>
+        <div class="hero-stat hero-stat--accent"><b>4</b><span>with an open incident</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="page-body">
+  <div class="container">
+    <div class="toolbar">
+      <label class="field field--grow"><svg class="i"><use href="#i-search"/></svg><input id="q" type="search" placeholder="Search products, e.g. fibre, 5G, hosting" aria-label="Search products"></label>
+      <div class="pills" data-group id="seg" role="group" aria-label="Segment">
+        <button class="pill" aria-pressed="true" data-seg="all">All</button>
+        <button class="pill" aria-pressed="false" data-seg="Home">Home</button>
+        <button class="pill" aria-pressed="false" data-seg="Enterprise">Enterprise</button>
+      </div>
+      <label class="toggle"><input type="checkbox" id="onlyInc"><i></i><span style="font-size:14px;font-weight:600;color:var(--gray-700)">Only with open incidents</span></label>
+    </div>
+    <div class="grid-3" id="grid"></div>
+    <div class="empty-inline" id="none" hidden>No product matches. Try another word, or <a href="feedback.html" style="color:var(--brand-700);font-weight:600">ask for it to be added</a>.</div>
+
+    <article class="detail" id="detail" aria-live="polite"></article>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="foot__strip"></div>
+  <div class="container foot__row">
+    <div style="display:flex;align-items:center;gap:12px"><div class="dk-logo" style="width:36px;height:36px;font-size:14px">DK</div><span style="font-weight:600;color:#fff">Data Kona</span></div>
+    <nav class="foot__links" aria-label="Footer"><a href="#">Our leadership</a><a href="#">Our teams</a><a href="#">Vision and priorities</a><a href="#">Culture</a></nav>
+  </div>
+</footer>
+</div>
+
+<a class="fab" href="feedback.html"><svg class="i"><use href="#i-chat"/></svg><span>Ask Data Kona</span></a>
+
+<script>
+{
+
+  // Pressed-state groups: buttons inside [data-group] act as a single-choice set
+  document.querySelectorAll('[data-group]').forEach(function(g){
+    g.addEventListener('click',function(e){var b=e.target.closest('button');if(!b||!g.contains(b))return;
+      g.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});});
+  });
+
+  var P=[
+   {id:'ftth',seg:'Home',icon:'home',name:'Home Fibre (FTTH)',tag:'home',inc:'INC001212121 · Home Fibre activation delays',
+    sum:'Fibre to the home for households in covered estates: installation, router set-up and activation.',
+    who:'Households in fibre-ready estates',setup:'Technician installation',support:'Router, ONT and line',
+    steps:[['Check coverage','Confirm the address is in a fibre-ready estate before booking.'],['Book installation','Schedule the technician visit and share the order number with the customer.'],['Activate','Once the ONT shows a steady PON light, activate the account and test browsing.'],['Hand over','Share the Wi-Fi name and password and explain how to reach support.']],
+    issues:[['Activation delays','Open incident: activations are taking longer than usual. Share the incident update and the expected fix time.'],['Red LOS light on the ONT','Usually a cut or bent fibre. Log a fault for a technician visit.'],['Slow Wi-Fi in some rooms','Check router placement and the device’s Wi-Fi band before escalating.']]},
+   {id:'4gh',seg:'Home',icon:'wifi',name:'4G for Home',tag:'home',
+    sum:'Plug-and-play 4G router bundles and data plans for homes without fibre.',
+    who:'Homes outside fibre coverage',setup:'Self set-up, plug and play',support:'Router and SIM',
+    steps:[['Insert the SIM','Make sure the data SIM is seated correctly in the router.'],['Power on and wait','Give the router two minutes to register on the network.'],['Connect devices','Use the Wi-Fi name and password on the label under the router.']],
+    issues:[['No internet, signal bars showing','Check the data bundle balance and expiry first.'],['Weak signal','Move the router near a window, away from thick walls.']]},
+   {id:'5gh',seg:'Home',icon:'wifi',name:'5G for Home',tag:'home',
+    sum:'5G home internet for covered areas: coverage checks, devices and plans.',
+    who:'Homes in 5G coverage',setup:'Self set-up with coverage check',support:'5G router and SIM',
+    steps:[['Run the coverage check','Confirm 5G coverage at the exact address.'],['Place the router','Pick the spot with the strongest 5G indicator.'],['Connect devices','Use the details on the router label.']],
+    issues:[['Router falls back to 4G','Coverage may be weak indoors. Try another spot near a window.'],['Speeds drop in the evening','Check for an incident in the area before escalating.']]},
+   {id:'ftb',seg:'Enterprise',icon:'building',name:'Fibre to the Business (FTTB)',tag:'ent',inc:'INC00909090 · IPRAN',
+    sum:'Dedicated and shared business fibre with service levels, delivered over IPRAN.',
+    who:'SMEs and corporates',setup:'Site survey and installation',support:'Line, CPE and SLA',
+    steps:[['Confirm the account','Verify the business account and the site address.'],['Check the SLA','Note the customer’s service level and response time.'],['Test the line','Run the line test before logging a fault.'],['Log and update','Log the fault with the test result and agree the next update time.']],
+    issues:[['IPRAN incident','Open incident. Share the update and avoid logging duplicate faults.'],['Intermittent drops','Collect timestamps of the drops before escalating.']]},
+   {id:'5gb',seg:'Enterprise',icon:'building',name:'5G for Business',tag:'ent',
+    sum:'5G connectivity for offices, branches and pop-up sites.',
+    who:'Offices, branches and temporary sites',setup:'Coverage check and delivery',support:'5G router, SIM and plan',
+    steps:[['Run the coverage check','Confirm coverage at every site on the order.'],['Deliver and activate','Activate the SIMs once the routers are delivered.'],['Confirm with the customer','Test browsing on site with the customer contact.']],
+    issues:[['Several sites offline','Check for an area incident before treating each site as a single fault.']]},
+   {id:'dom',seg:'Enterprise',icon:'globe',name:'Domains & Website Hosting',tag:'dom',inc:'INC00909091 · Domain',
+    sum:'Domain registration, DNS and hosting plans for business websites.',
+    who:'Businesses with a website or email domain',setup:'Online order and DNS set-up',support:'Domain, DNS and hosting',
+    steps:[['Confirm the domain','Check the spelling and the registrant account.'],['Check DNS','Confirm the records point to the right host.'],['Allow propagation','DNS changes can take a few hours to apply everywhere.']],
+    issues:[['Domain incident','Open incident. Share the update with the customer.'],['Site not loading after a change','Usually DNS propagation. Ask the customer to retry after a few hours.']]},
+   {id:'cp',seg:'Enterprise',icon:'server',name:'cPanel',tag:'cp',inc:'INC004545454 · cPanel',
+    sum:'Hosting control panel: logins, email accounts and backups.',
+    who:'Hosting customers who manage their own site',setup:'Account created with the hosting plan',support:'Logins, email and backups',
+    steps:[['Verify the account owner','Confirm identity before any password reset.'],['Reset the login','Send the reset link to the registered email.'],['Check email accounts','Confirm mailbox quotas if mail is bouncing.']],
+    issues:[['cPanel incident','Open incident: a fix is in progress.'],['Emails bouncing','Mailbox quota is usually full. Ask the customer to clear space.']]}
+  ];
+  var tag={home:'badge--home',ent:'badge--ent',dom:'badge--domain',cp:'badge--cpanel'};
+  var grid=document.getElementById('grid'),det=document.getElementById('detail'),seg='all',sel='ftth';
+  function card(p){return '<button class="tile'+(p.id===sel?'':'')+'" aria-pressed="'+(p.id===sel)+'" data-id="'+p.id+'">'
+    +'<div class="tile__top"><span class="feat-icon"><svg class="i"><use href="#i-'+p.icon+'"/></svg></span>'
+    +(p.inc?'<span class="badge badge--domain"><span class="dot"></span>Open incident</span>':'<span class="badge '+tag[p.tag]+'">'+p.seg+'</span>')+'</div>'
+    +'<h3>'+p.name+'</h3><p>'+p.sum+'</p><div class="tile__foot">View details <svg class="i"><use href="#i-arrow"/></svg></div></button>';}
+  function render(){var q=document.getElementById('q').value.trim().toLowerCase(),only=document.getElementById('onlyInc').checked;
+    var list=P.filter(function(p){return (seg==='all'||p.seg===seg)&&(!only||p.inc)&&(!q||(p.name+' '+p.sum).toLowerCase().indexOf(q)>-1)});
+    grid.innerHTML=list.map(card).join('');document.getElementById('none').hidden=list.length>0;}
+  function detail(){var p=P.filter(function(x){return x.id===sel})[0];
+    det.innerHTML='<div class="detail__head"><div><span class="badge '+tag[p.tag]+'">'+p.seg+'</span><h2>'+p.name+'</h2><p>'+p.sum+'</p></div>'
+     +'<div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn btn--secondary btn--sm" href="documents.html"><svg class="i"><use href="#i-book"/></svg>Manual</a><a class="btn btn--primary btn--sm" href="find-a-solution.html?p='+p.id+'">Troubleshoot <svg class="i"><use href="#i-arrow"/></svg></a></div></div>'
+     +'<div class="utabs" role="tablist" id="tabs"><button role="tab" aria-selected="true" data-t="o">Overview</button><button role="tab" aria-selected="false" data-t="s">Set-up</button><button role="tab" aria-selected="false" data-t="i">Known issues</button></div>'
+     +'<div class="detail__body" id="tb"></div>';
+    var panes={o:(p.inc?'<div class="callout callout--warn" style="margin:0 0 20px"><svg class="i"><use href="#i-alert"/></svg><div><b>Open incident</b>'+p.inc+'. <a href="incidents.html" style="font-weight:600;text-decoration:underline">See the latest update</a></div></div>':'')
+       +'<div class="facts"><div class="fact"><small>Who it’s for</small><b>'+p.who+'</b></div><div class="fact"><small>Set-up</small><b>'+p.setup+'</b></div><div class="fact"><small>We support</small><b>'+p.support+'</b></div></div>',
+      s:'<ol class="steps">'+p.steps.map(function(s){return '<li><div><b>'+s[0]+'</b><span>'+s[1]+'</span></div></li>'}).join('')+'</ol>',
+      i:p.issues.map(function(s){return '<div class="issue"><svg class="i"><use href="#i-alert"/></svg><div><b>'+s[0]+'</b><span>'+s[1]+'</span></div></div>'}).join('')};
+    var tb=document.getElementById('tb');tb.innerHTML=panes.o;
+    document.getElementById('tabs').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;
+      this.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-selected',x===b)});tb.innerHTML=panes[b.dataset.t];});}
+  grid.addEventListener('click',function(e){var b=e.target.closest('.tile');if(!b)return;sel=b.dataset.id;render();detail();det.scrollIntoView({behavior:'smooth',block:'start'});});
+  document.getElementById('seg').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;seg=b.dataset.seg;render();});
+  document.getElementById('q').addEventListener('input',render);
+  document.getElementById('onlyInc').addEventListener('change',render);
+  render();detail();
+
+}
+</script>
+</body>
+</html>

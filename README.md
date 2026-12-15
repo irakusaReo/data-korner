@@ -1,11 +1,29 @@
-# Data Kona · home page redesign
+# Data Kona · site redesign
 
-A redesign of the Data Kona SharePoint home page that uses the layout ideas from the PACE site and follows the DIRA PRO design language.
+A redesign of the Data Kona SharePoint site that uses the layout ideas from the PACE site and follows the DIRA PRO design language. Static HTML, open `index.html` in a browser.
 
-- `index.html`: the full page as one static HTML file (no build step, no external assets). Open it in a browser.
-- `docs/preview-desktop.png`: full-page preview at 1440px.
+## Pages
 
-## Sections
+| Page | File | What it does |
+|---|---|---|
+| Home | `index.html` | Hub page (sections below) |
+| Products | `products.html` | Product catalogue with search, segment filter and a detail panel (overview, set-up, known issues) |
+| Find a solution | `find-a-solution.html` | Three-step troubleshooting wizard: product, symptom, checklist, then solved or escalate. `?p=<product>` preselects a product |
+| Incidents | `incidents.html` | 30-day service health per category, incident table with filters, side drawer with timeline and the customer update |
+| System links | `system-links.html` | Tools directory by category with search; pinned tools are saved in the browser |
+| TL schedule | `tl-schedule.html` | Team leader on shift now and next, weekly roster, escalation ladder |
+| Documents | `documents.html` | Document library with recently updated, categories, file type filter and sort |
+| Feedback | `feedback.html` | Feedback form with validation, upload, anonymous option and a success state |
+
+Names, numbers, statuses and system names on the inner pages are sample values or placeholders, and each page says so.
+
+## How it is built
+
+- `src/<page>.html` holds each page's main content (first line: title, nav label, description) and `src/<page>.js` its script.
+- `css/dira-kona.css` holds the DIRA PRO tokens and home page styles; `css/pages.css` the inner page components.
+- `python3 tools/build.py` wraps every page in the shared suite bar, header, nav and footer and writes the HTML files to the repo root. Edit `src/`, then rebuild.
+
+## Home page sections
 
 1. Split hero with search, primary actions and a live-incident card
 2. Dark status band with headline numbers (sample values)

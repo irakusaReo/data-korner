@@ -1,0 +1,42 @@
+<!-- title: Data Kona · System links | nav: System links | search: The Data Kona system links page, a searchable directory of the tools customer service agents use, grouped by category, with pinned favourites saved in the browser. Looks like an app launcher on a green intranet. -->
+<section class="page-hero">
+  <div class="container">
+    <div class="crumbs"><a href="index.html">Home</a><svg class="i"><use href="#i-chev-r"/></svg><span>System links</span></div>
+    <div class="page-hero__grid">
+      <div>
+        <div class="eyebrow">Tools directory</div>
+        <h1 class="display-md">Every system you need, one click away</h1>
+        <p class="lead">Search the tools you use on a call, pin the ones you open every day, and they’ll wait for you here.</p>
+      </div>
+      <div>
+        <div class="eyebrow" style="margin-bottom:12px">Your pinned tools</div>
+        <div class="pinned-row" id="pinned"></div>
+      </div>
+    </div>
+    <p class="sample-note">System names and addresses are placeholders. Replace them with the real tool list before go-live.</p>
+  </div>
+</section>
+
+<section class="page-body">
+  <div class="container with-side">
+    <aside class="side">
+      <div>
+        <h3>Categories</h3>
+        <div class="side-list" id="cats" data-group></div>
+      </div>
+      <div class="side-card">
+        <h4>Link missing or broken?</h4>
+        <p>Tell us and we’ll add or fix it within a working day.</p>
+        <a class="btn btn--secondary btn--sm" href="feedback.html?type=link">Report a link <svg class="i"><use href="#i-arrow"/></svg></a>
+      </div>
+    </aside>
+    <div>
+      <div class="toolbar">
+        <label class="field field--grow"><svg class="i"><use href="#i-search"/></svg><input id="lq" type="search" placeholder="Search tools, e.g. CRM, coverage, reports" aria-label="Search tools"></label>
+        <span class="result-count" id="lcount"></span>
+      </div>
+      <div id="groups"></div>
+      <div class="empty-inline" id="lnone" hidden>No tools match. Check the spelling, or <a href="feedback.html?type=link" style="color:var(--brand-700);font-weight:600">ask for it to be added</a>.</div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,44 @@
+<!-- title: Data Kona · Find a solution | nav: Find a solution | search: The Data Kona find a solution page, a three-step troubleshooting guide for customer service agents: pick a product, pick the symptom, then work through a checklist of fixes before escalating. Looks like a step-by-step wizard on a green intranet with a popular fixes sidebar. -->
+<section class="page-hero">
+  <div class="container">
+    <div class="crumbs"><a href="index.html">Home</a><svg class="i"><use href="#i-chev-r"/></svg><span>Find a solution</span></div>
+    <div class="page-hero__grid">
+      <div>
+        <div class="eyebrow">Guided troubleshooting</div>
+        <h1 class="display-md">Fix it on the first call, in three steps</h1>
+        <p class="lead">Pick the product, pick what the customer is seeing, then work through the checks in order. If nothing works, we tell you exactly where to escalate.</p>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat"><b>7</b><span>products covered</span></div>
+        <div class="hero-stat"><b>18</b><span>common symptoms</span></div>
+        <div class="hero-stat hero-stat--accent"><b>3</b><span>steps to a fix</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="page-body">
+  <div class="container with-side">
+    <aside class="side side--after">
+      <div>
+        <h3>Popular fixes</h3>
+        <div class="side-pop" id="popular"></div>
+      </div>
+      <div class="side-card">
+        <h4>Is it an incident?</h4>
+        <p>If several customers report the same thing, check open incidents before troubleshooting one by one.</p>
+        <a class="btn btn--secondary btn--sm" href="incidents.html">Open incidents <svg class="i"><use href="#i-arrow"/></svg></a>
+      </div>
+    </aside>
+
+    <div class="wizard" id="wizard">
+      <div class="wiz-steps" id="wsteps">
+        <button class="wiz-step" data-s="1"><i>1</i><span>Product<small id="s1v">Choose a product</small></span></button>
+        <button class="wiz-step" data-s="2"><i>2</i><span>Symptom<small id="s2v">What the customer sees</small></span></button>
+        <button class="wiz-step" data-s="3"><i>3</i><span>Fix<small>Checks, then escalate</small></span></button>
+      </div>
+      <div class="wiz-body" id="wbody" aria-live="polite"></div>
+      <div class="wiz-foot" id="wfoot"></div>
+    </div>
+  </div>
+</section>

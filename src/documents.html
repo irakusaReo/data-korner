@@ -1,0 +1,60 @@
+<!-- title: Data Kona · Documents | nav: Documents | search: The Data Kona documents page, a library of product manuals, process guides, scripts and reports for customer service agents, with categories, search, file type filters, sorting and recently updated documents. Looks like a document library on a green intranet. -->
+<section class="page-hero">
+  <div class="container">
+    <div class="crumbs"><a href="index.html">Home</a><svg class="i"><use href="#i-chev-r"/></svg><span>Documents</span></div>
+    <div class="page-hero__grid">
+      <div>
+        <div class="eyebrow">Document library</div>
+        <h1 class="display-md">Manuals, processes and scripts, always the latest version</h1>
+        <p class="lead">One place for every product manual and process guide. If it’s here, it’s current.</p>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat"><b>14</b><span>documents</span></div>
+        <div class="hero-stat"><b>5</b><span>categories</span></div>
+        <div class="hero-stat hero-stat--accent"><b>3</b><span>updated this week</span></div>
+      </div>
+    </div>
+    <p class="sample-note">Document names, owners and dates are sample values for the design.</p>
+  </div>
+</section>
+
+<section class="page-body">
+  <div class="container">
+    <div class="sec-title"><h2>Recently updated</h2></div>
+    <div class="recent" id="recent"></div>
+
+    <div class="with-side">
+      <aside class="side side--after">
+        <div>
+          <h3>Categories</h3>
+          <div class="side-list" id="dcats" data-group></div>
+        </div>
+        <div class="side-card">
+          <h4>Need a document?</h4>
+          <p>Can’t find a manual or process? Request it and the owner will be notified.</p>
+          <a class="btn btn--secondary btn--sm" href="feedback.html?type=doc">Request a document <svg class="i"><use href="#i-arrow"/></svg></a>
+        </div>
+      </aside>
+      <div>
+        <div class="toolbar">
+          <label class="field field--grow"><svg class="i"><use href="#i-search"/></svg><input id="dq" type="search" placeholder="Search documents" aria-label="Search documents"></label>
+          <div class="pills" data-group id="dtype" role="group" aria-label="File type">
+            <button class="pill" aria-pressed="true" data-t="">All</button><button class="pill" aria-pressed="false" data-t="pdf">PDF</button><button class="pill" aria-pressed="false" data-t="docx">Word</button><button class="pill" aria-pressed="false" data-t="pptx">PowerPoint</button><button class="pill" aria-pressed="false" data-t="xlsx">Excel</button>
+          </div>
+          <select class="select" id="dsort" aria-label="Sort"><option value="new">Newest first</option><option value="az">Name A–Z</option></select>
+        </div>
+        <div class="card">
+          <div class="table-scroll">
+          <table>
+            <colgroup><col style="width:46%"><col class="col-hide-sm" style="width:20%"><col class="col-hide" style="width:18%"><col style="width:16%"></colgroup>
+            <thead><tr><th>Name</th><th class="col-hide-sm">Category</th><th class="col-hide">Owner</th><th>Updated</th></tr></thead>
+            <tbody id="drows"></tbody>
+          </table>
+          </div>
+          <div class="empty-inline" id="dnone" hidden style="margin:24px">No documents match. Try another word or file type.</div>
+          <div class="card__foot"><span id="dfoot"></span><span class="muted" style="font-size:13px">Opens in SharePoint</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
