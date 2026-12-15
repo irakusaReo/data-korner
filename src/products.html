@@ -1,0 +1,36 @@
+<!-- title: Data Kona · Products | nav: Products | search: The Data Kona products page, a catalogue of Home and Enterprise data products for customer service agents. Filter cards by segment, search, and open a product to see its overview, set-up steps, known issues and open incidents. Looks like a product knowledge base on a green intranet. -->
+<section class="page-hero">
+  <div class="container">
+    <div class="crumbs"><a href="index.html">Home</a><svg class="i"><use href="#i-chev-r"/></svg><span>Products</span></div>
+    <div class="page-hero__grid">
+      <div>
+        <div class="eyebrow">Product knowledge hub</div>
+        <h1 class="display-md">Every data product, from the home to the enterprise</h1>
+        <p class="lead">Find a product, check who it’s for, how it’s set up and what usually goes wrong, before you put the customer on hold.</p>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat"><b>7</b><span>products documented</span></div>
+        <div class="hero-stat"><b>3</b><span>Home products</span></div>
+        <div class="hero-stat hero-stat--accent"><b>4</b><span>with an open incident</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="page-body">
+  <div class="container">
+    <div class="toolbar">
+      <label class="field field--grow"><svg class="i"><use href="#i-search"/></svg><input id="q" type="search" placeholder="Search products, e.g. fibre, 5G, hosting" aria-label="Search products"></label>
+      <div class="pills" data-group id="seg" role="group" aria-label="Segment">
+        <button class="pill" aria-pressed="true" data-seg="all">All</button>
+        <button class="pill" aria-pressed="false" data-seg="Home">Home</button>
+        <button class="pill" aria-pressed="false" data-seg="Enterprise">Enterprise</button>
+      </div>
+      <label class="toggle"><input type="checkbox" id="onlyInc"><i></i><span style="font-size:14px;font-weight:600;color:var(--gray-700)">Only with open incidents</span></label>
+    </div>
+    <div class="grid-3" id="grid"></div>
+    <div class="empty-inline" id="none" hidden>No product matches. Try another word, or <a href="feedback.html" style="color:var(--brand-700);font-weight:600">ask for it to be added</a>.</div>
+
+    <article class="detail" id="detail" aria-live="polite"></article>
+  </div>
+</section>

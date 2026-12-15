@@ -1,0 +1,301 @@
+<!-- title: Data Kona · Home | nav: Home | search: A redesign mock-up of the Data Kona intranet home page, a data support hub for customer service agents. It shows a green split hero with search, a dark status band with headline numbers, numbered quick-access cards, a product matrix, a four-step troubleshooting staircase and a current incidents table. Also known as an intranet landing page or SharePoint site concept. -->
+<!-- 1. Hero -->
+<section class="hero">
+  <div class="hero__copy">
+    <div class="eyebrow">Data Kona · Your data support hub</div>
+    <h1 class="display-xl">Support customers confidently</h1>
+    <p class="lead">Product knowledge, troubleshooting and live incident updates for every Home and Enterprise data product, in one place.</p>
+    <div class="hero__rule"></div>
+    <form class="hero__search" role="search" onsubmit="return false">
+      <svg class="i" style="color:var(--gray-500)"><use href="#i-search"/></svg>
+      <input type="search" placeholder="Search a product, error or fix, e.g. “FTTH no LOS light”" aria-label="Search Data Kona">
+      <button class="btn btn--primary btn--sm" type="submit">Search</button>
+    </form>
+    <div class="hero__ctas">
+      <a class="btn btn--primary" href="find-a-solution.html">Find a solution <svg class="i"><use href="#i-arrow"/></svg></a>
+      <a class="btn btn--secondary" href="products.html">Explore products</a>
+    </div>
+    <div class="hero__chips"><span>Popular:</span>
+      <a class="chip" href="#">Home Fibre activation</a><a class="chip" href="#">5G router setup</a><a class="chip" href="#">cPanel password reset</a>
+    </div>
+  </div>
+  <div class="hero__art" aria-hidden="true">
+    <!-- Brand illustration: oversized letters + connected nodes, in the PACE duotone style -->
+    <svg class="bg" viewBox="0 0 640 560" preserveAspectRatio="xMidYMid slice">
+      <rect width="640" height="560" fill="#35A839"/>
+      <g fill="#4CC64F" font-family="Inter, sans-serif" font-weight="800">
+        <text x="-30" y="190" font-size="230" transform="rotate(-12 200 150)">DATA</text>
+        <text x="190" y="460" font-size="230" transform="rotate(8 400 400)">KONA</text>
+      </g>
+      <g stroke="#0F2417" stroke-opacity=".35" stroke-width="10" fill="none">
+        <path d="M120 120 L330 250 L520 150 M330 250 L300 420 L520 380"/>
+      </g>
+      <g fill="#EBF6EB" stroke="#0F2417" stroke-opacity=".25" stroke-width="6">
+        <circle cx="120" cy="120" r="34"/><circle cx="330" cy="250" r="50"/><circle cx="520" cy="150" r="30"/><circle cx="300" cy="420" r="26"/><circle cx="520" cy="380" r="40"/>
+      </g>
+      <g fill="#35A839"><circle cx="120" cy="120" r="14"/><circle cx="330" cy="250" r="22"/><circle cx="520" cy="150" r="12"/><circle cx="300" cy="420" r="10"/><circle cx="520" cy="380" r="17"/></g>
+    </svg>
+    <div class="hero__card">
+      <div class="hero__card-top"><span class="pulse">Live now</span><span class="badge badge--onwhite">4 open incidents</span></div>
+      <h3>Home Fibre activation delays</h3>
+      <p>INC001212121 · Home products · Owner George Kimunya · Updated 9 Oct</p>
+    </div>
+  </div>
+</section>
+
+<!-- 2. Live status band -->
+<section class="band section" aria-labelledby="status-h">
+  <div class="container">
+    <div class="section__head">
+      <div>
+        <div class="eyebrow">Network &amp; product status</div>
+        <h2 class="display-md" id="status-h">Know what is affecting customers before they call</h2>
+        <p>A daily snapshot from the incident list and the feedback form. Figures shown are sample values.</p>
+      </div>
+      <a class="btn btn--ghost-dark" href="incidents.html">View incidents <svg class="i"><use href="#i-arrow"/></svg></a>
+    </div>
+    <div class="status-grid">
+      <div class="status-grid__label">Today at a glance</div>
+      <div class="stat-card">
+        <h3>Open incidents</h3>
+        <div class="stat-card__row">
+          <div><div class="stat-card__num">4</div><div class="stat-card__cap">across 4 product categories</div><span class="trend trend--up">▲ 1 since yesterday</span></div>
+          <div><div class="stat-card__num">1</div><div class="stat-card__cap">affecting Home Fibre activations</div></div>
+        </div>
+      </div>
+      <div class="stat-card">
+        <h3>Resolution</h3>
+        <div class="stat-card__row">
+          <div><div class="stat-card__num">6h</div><div class="stat-card__cap">average time to resolve this week</div><span class="trend trend--down">▼ 2h vs last week</span></div>
+          <div><div class="stat-card__num">92%</div><div class="stat-card__cap">solved without escalation</div></div>
+        </div>
+      </div>
+      <div class="stat-card">
+        <h3>Knowledge</h3>
+        <div class="stat-card__row">
+          <div><div class="stat-card__num">7</div><div class="stat-card__cap">products with manuals and fixes</div></div>
+          <div><div class="stat-card__num">38</div><div class="stat-card__cap">feedback items this month</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. Quick access -->
+<section class="section" id="quick" aria-labelledby="qa-h">
+  <div class="container">
+    <div class="section__head">
+      <div>
+        <div class="eyebrow">Quick access</div>
+        <h2 class="display-md" id="qa-h">Everything an agent reaches for, one click away</h2>
+      </div>
+    </div>
+    <div class="qa-grid">
+      <a class="qa-card" href="products.html">
+        <div class="qa-card__top"><span class="qa-card__num">01</span><span class="feat-icon"><svg class="i"><use href="#i-box"/></svg></span></div>
+        <h3>Products</h3><p>Plans, pricing, eligibility and set-up for every Home and Enterprise data product.</p>
+        <div class="qa-card__foot">Browse 7 products <svg class="i"><use href="#i-arrow"/></svg></div>
+      </a>
+      <a class="qa-card" href="documents.html">
+        <div class="qa-card__top"><span class="qa-card__num">02</span><span class="feat-icon"><svg class="i"><use href="#i-book"/></svg></span></div>
+        <h3>Manuals</h3><p>Step-by-step guides for routers, activations and self-service tools.</p>
+        <div class="qa-card__foot">Open manuals <svg class="i"><use href="#i-arrow"/></svg></div>
+      </a>
+      <a class="qa-card qa-card--dark" href="incidents.html">
+        <div class="qa-card__top"><span class="qa-card__num">03</span><span class="feat-icon"><svg class="i"><use href="#i-pulse"/></svg></span></div>
+        <h3>Operations</h3><p>Current incidents, maintenance windows and escalation contacts.</p>
+        <div class="qa-card__foot">4 open incidents <svg class="i"><use href="#i-arrow"/></svg></div>
+      </a>
+      <a class="qa-card" href="system-links.html">
+        <div class="qa-card__top"><span class="qa-card__num">04</span><span class="feat-icon"><svg class="i"><use href="#i-link"/></svg></span></div>
+        <h3>System links</h3><p>The tools you use on every call, from CRM to provisioning portals.</p>
+        <div class="qa-card__foot">Open system links <svg class="i"><use href="#i-arrow"/></svg></div>
+      </a>
+      <a class="qa-card" href="tl-schedule.html">
+        <div class="qa-card__top"><span class="qa-card__num">05</span><span class="feat-icon"><svg class="i"><use href="#i-cal"/></svg></span></div>
+        <h3>TL schedule</h3><p>Who is the team leader on shift right now, and how to reach them.</p>
+        <div class="qa-card__foot">See today’s roster <svg class="i"><use href="#i-arrow"/></svg></div>
+      </a>
+      <a class="qa-card" href="feedback.html">
+        <div class="qa-card__top"><span class="qa-card__num">06</span><span class="feat-icon"><svg class="i"><use href="#i-help"/></svg></span></div>
+        <h3>Help and feedback</h3><p>Report a gap in the knowledge base or suggest an improvement.</p>
+        <div class="qa-card__foot">Give feedback <svg class="i"><use href="#i-arrow"/></svg></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- 4. Product knowledge hub -->
+<section class="section" id="products" style="padding-top:0" aria-labelledby="prod-h">
+  <div class="container">
+    <div class="section__head">
+      <div>
+        <div class="eyebrow">Product knowledge hub</div>
+        <h2 class="display-md" id="prod-h">Every data product, from the home to the enterprise</h2>
+        <p>Pick a product for plans, set-up, known issues and fixes. Products with an open incident are flagged.</p>
+      </div>
+      <a class="btn btn--secondary" href="products.html">All products <svg class="i"><use href="#i-arrow"/></svg></a>
+    </div>
+    <div class="matrix">
+      <div class="matrix__body">
+        <div class="matrix__row">
+          <div class="matrix__head"><strong>Home</strong><span>Residential customers</span></div>
+          <a class="prod prod--feature" href="#">
+            <span class="badge badge--onwhite prod__tag"><span class="dot"></span>1 open incident</span>
+            <h4>Home Fibre (FTTH)</h4><p>Fibre to the home: packages, installation, router set-up and activation.</p>
+            <div class="prod__links"><span>Manual</span><span>Troubleshoot</span></div>
+          </a>
+          <a class="prod" href="#"><span class="badge badge--home prod__tag">Home</span><h4>4G for Home</h4><p>Plug-and-play 4G router bundles and data plans.</p><div class="prod__links"><span>Manual</span><span>Troubleshoot</span></div></a>
+          <a class="prod" href="#"><span class="badge badge--home prod__tag">Home</span><h4>5G for Home</h4><p>5G home internet: coverage checks, devices and plans.</p><div class="prod__links"><span>Manual</span><span>Troubleshoot</span></div></a>
+          <div class="prod prod--empty">Space for the next<br>Home product</div>
+        </div>
+        <div class="matrix__row">
+          <div class="matrix__head"><strong>Enterprise</strong><span>SME and corporate</span></div>
+          <a class="prod" href="#"><span class="badge badge--ent prod__tag"><span class="dot"></span>1 open incident</span><h4>Fibre to the Business (FTTB)</h4><p>Dedicated and shared business fibre, SLAs and IPRAN.</p><div class="prod__links"><span>Manual</span><span>Troubleshoot</span></div></a>
+          <a class="prod" href="#"><span class="badge badge--ent prod__tag">Enterprise</span><h4>5G for Business</h4><p>5G connectivity for offices, branches and pop-up sites.</p><div class="prod__links"><span>Manual</span><span>Troubleshoot</span></div></a>
+          <a class="prod" href="#"><span class="badge badge--domain prod__tag"><span class="dot"></span>1 open incident</span><h4>Domains &amp; Website Hosting</h4><p>Domain registration, DNS and hosting plans.</p><div class="prod__links"><span>Manual</span><span>Troubleshoot</span></div></a>
+          <a class="prod" href="#"><span class="badge badge--cpanel prod__tag"><span class="dot"></span>1 open incident</span><h4>cPanel</h4><p>Hosting control panel: logins, email accounts and backups.</p><div class="prod__links"><span>Manual</span><span>Troubleshoot</span></div></a>
+        </div>
+        <div class="matrix__foot"><strong>Can’t find the product?</strong><span>Search Data Kona or ask in Help and feedback, and the content team will add it.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. Find a solution -->
+<section class="section" id="solve" style="background:var(--gray-50)" aria-labelledby="solve-h">
+  <div class="container">
+    <div class="eyebrow">Find a solution</div>
+    <h2 class="display-md" id="solve-h" style="margin-top:12px">Four steps from a customer’s problem to a fix</h2>
+    <div class="journey-intro" style="margin-top:32px">
+      <p><b>Start with the product, end with a resolved customer.</b> Each step links to the right page, so agents don’t have to hunt through lists.</p>
+      <div class="journey-arrow">
+        <div class="journey-arrow__labels"><span>Customer calls</span><em>to</em><span>Resolved</span></div>
+        <div class="journey-arrow__bar"></div>
+      </div>
+    </div>
+    <div class="stairs">
+      <div class="step step--1">
+        <div class="step__n"><b>1</b><span>Identify</span></div>
+        <h3>Find the product</h3>
+        <p>Confirm which product and plan the customer is on.</p>
+        <a href="products.html">Products <svg class="i"><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="step step--2">
+        <div class="step__n"><b>2</b><span>Check</span></div>
+        <h3>Look for an incident</h3>
+        <p>If there is a live incident, share the update and the expected fix time.</p>
+        <a href="incidents.html">Current incidents <svg class="i"><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="step step--3">
+        <div class="step__n"><b>3</b><span>Fix</span></div>
+        <h3>Follow the manual</h3>
+        <p>Walk the customer through the troubleshooting guide for their device and product.</p>
+        <a href="documents.html">Manuals <svg class="i"><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="step step--4">
+        <div class="step__n"><b>4</b><span>Escalate</span></div>
+        <h3>Escalate the right way</h3>
+        <p>Still not working? Check the TL on shift and the escalation path in System links.</p>
+        <a href="tl-schedule.html">TL schedule <svg class="i"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+    <div class="foundation">
+      <div><div class="eyebrow">The foundation</div><h3>Operations</h3></div>
+      <div><p>Every step draws on the same incident list, manuals and system links, kept current by the Data Kona team.</p></div>
+      <div><div class="num">4</div><div class="cap">open incidents</div></div>
+      <div><div class="num">7</div><div class="cap">products documented</div></div>
+      <div><div class="num">24/7</div><div class="cap">TL cover on the schedule</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. Current incidents -->
+<section class="section" id="incidents" aria-labelledby="inc-h">
+  <div class="container">
+    <div class="section__head">
+      <div>
+        <div class="eyebrow">Operations</div>
+        <h2 class="display-md" id="inc-h">Current incidents</h2>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card__head">
+        <div class="card__title">Open incidents <span class="count">4</span></div>
+        <div class="tabs" role="group" aria-label="Filter by category">
+          <button aria-pressed="true">All</button><button aria-pressed="false">Home</button><button aria-pressed="false">Enterprise</button><button aria-pressed="false">Domain</button><button aria-pressed="false">cPanel</button>
+        </div>
+        <div class="card__actions">
+          <button class="btn-icon"><svg class="i"><use href="#i-filter"/></svg>Filters</button>
+          <button class="btn-icon col-hide-sm"><svg class="i"><use href="#i-download"/></svg>Export to Excel</button>
+        </div>
+      </div>
+      <table>
+        <colgroup><col style="width:18%"><col style="width:16%"><col style="width:24%"><col class="col-hide-sm" style="width:16%"><col style="width:14%"><col class="col-hide" style="width:12%"></colgroup>
+        <thead><tr><th>Incident</th><th>Category</th><th>Description</th><th class="col-hide-sm">Owner</th><th>Status</th><th class="col-hide">Updated</th></tr></thead>
+        <tbody>
+          <tr><td class="inc">INC001212121<small>Opened 15 Sep</small></td><td><span class="badge badge--home">Home product</span></td><td>Home Fibre activation delays</td><td class="col-hide-sm"><span class="who"><span class="avatar">GK</span>George Kimunya</span></td><td><span class="status status--inv"><span class="dot"></span>Investigating</span></td><td class="col-hide">9 Oct</td></tr>
+          <tr><td class="inc">INC00909090<small>Opened 15 Sep</small></td><td><span class="badge badge--ent">Enterprise</span></td><td>IPRAN</td><td class="col-hide-sm"><span class="muted">Unassigned</span></td><td><span class="status status--mon"><span class="dot"></span>Monitoring</span></td><td class="col-hide">9 Oct</td></tr>
+          <tr><td class="inc">INC00909091<small>Opened 15 Sep</small></td><td><span class="badge badge--domain">Domain</span></td><td><span class="muted">No description yet</span></td><td class="col-hide-sm"><span class="muted">Unassigned</span></td><td><span class="status status--inv"><span class="dot"></span>Investigating</span></td><td class="col-hide">9 Oct</td></tr>
+          <tr><td class="inc">INC004545454<small>Opened 15 Sep</small></td><td><span class="badge badge--cpanel">cPanel</span></td><td><span class="muted">No description yet</span></td><td class="col-hide-sm"><span class="muted">Unassigned</span></td><td><span class="status status--fix"><span class="dot"></span>Fix in progress</span></td><td class="col-hide">9 Oct</td></tr>
+        </tbody>
+      </table>
+      <div class="card__foot"><span>Showing 4 of 4 · Logged by Vivian Murigi</span><a class="btn btn--link" href="incidents.html">See full list <svg class="i"><use href="#i-arrow"/></svg></a></div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. News + events -->
+<section class="section" style="padding-top:0" aria-label="News and events">
+  <div class="container two-col">
+    <div class="card">
+      <div class="card__head"><div class="card__title">News</div><a class="btn btn--link" href="#">See all</a></div>
+      <div class="empty">
+        <span class="feat-icon"><svg class="i"><use href="#i-news"/></svg></span>
+        <h4>No news posts yet</h4>
+        <p>Product launches, process changes and updates from the Data Kona team will appear here.</p>
+        <a class="btn btn--secondary btn--sm" href="#">Post an update</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card__head"><div class="card__title">Upcoming events</div><a class="btn btn--link" href="#">See all</a></div>
+      <div class="empty">
+        <span class="feat-icon"><svg class="i"><use href="#i-cal"/></svg></span>
+        <h4>No upcoming events</h4>
+        <p>Trainings and product briefings will show here once scheduled.</p>
+        <a class="btn btn--secondary btn--sm" href="#">Add event</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 8. Help + community -->
+<section class="section" id="help" style="background:var(--gray-50)" aria-labelledby="help-h">
+  <div class="container">
+    <div class="eyebrow">Help and community</div>
+    <h2 class="display-md" id="help-h" style="margin:12px 0 40px">Learn from the team, and help improve Data Kona</h2>
+    <div class="ruled">
+      <a href="documents.html"><h3><svg class="i"><use href="#i-book"/></svg>Manuals</h3><p>Device and product guides, kept current by the content team.</p></a>
+      <a href="documents.html"><h3><svg class="i"><use href="#i-file"/></svg>Documents</h3><p>Process notes, product briefs and training decks.</p></a>
+      <a href="feedback.html"><h3><svg class="i"><use href="#i-help"/></svg>Feedback</h3><p>Tell us what’s missing or wrong in the knowledge base.</p></a>
+      <a href="#"><h3><svg class="i"><use href="#i-users"/></svg>Communities</h3><p>Ask questions and share fixes with agents across CX.</p></a>
+    </div>
+    <div class="community">
+      <div class="community__cta">
+        <div>
+          <div class="eyebrow" style="color:var(--brand-50)">Viva Engage</div>
+          <h3 style="margin-top:12px">Share a fix that worked</h3>
+          <p>Questions, ideas and wins from the floor, in the Data Kona community.</p>
+        </div>
+        <div class="composer"><span class="avatar">AO</span><span>Share thoughts, ideas or updates</span><button class="btn btn--primary btn--sm">Post</button></div>
+      </div>
+      <div class="card">
+        <div class="post">
+          <div class="post__meta"><span class="avatar">SU</span><div><b>Safaricom Staff Updates</b><small>Announcement in All Company · Yesterday at 9:23 AM</small></div><a class="btn btn--link" style="margin-left:auto" href="#">View all</a></div>
+          <p>The way we work is changing, and we are already seeing these shifts take shape across different teams. As we continue our G4G journey, teams are… <a href="#" style="color:var(--brand-600);font-weight:600">see more</a></p>
+          <div class="post__acts"><span><svg class="i"><use href="#i-thumb"/></svg>Like</span><span><svg class="i"><use href="#i-chat"/></svg>Comment</span><span style="margin-left:auto;font-weight:400">Seen by 3,529</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

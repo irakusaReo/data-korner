@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data Kona · System links</title>
+<meta name="claude:search" content="The Data Kona system links page, a searchable directory of the tools customer service agents use, grouped by category, with pinned favourites saved in the browser. Looks like an app launcher on a green intranet.">
+<link rel="stylesheet" href="css/dira-kona.css">
+<link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.3 6.5 20.2l1-6.2L3 9.6l6.2-.9z"/></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="m3 8 9 5 9-5M12 13v8"/></symbol>
+  <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3M12 17h.01"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></symbol>
+  <symbol id="i-pulse" viewBox="0 0 24 24"><path d="M22 12h-4l-3 8L9 4l-3 8H2"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></symbol>
+  <symbol id="i-filter" viewBox="0 0 24 24"><path d="M3 5h18M6 12h12M10 19h4"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></symbol>
+  <symbol id="i-news" viewBox="0 0 24 24"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8M15 18h-5M10 6h8v4h-8z"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8M8 13h5"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></symbol>
+  <symbol id="i-thumb" viewBox="0 0 24 24"><path d="M7 10v12M15 5.9 14 10h5.8a2 2 0 0 1 1.9 2.6l-2.3 7A2 2 0 0 1 17.5 21H7V10l4-8a3 3 0 0 1 4 3.9z"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0zM12 9v4M12 17h.01"/></symbol>
+  <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 0 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 0 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 0 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 0 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></symbol>
+  <symbol id="i-ext" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-upload" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M17 8l-5-5-5 5M12 3v12"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 17v5M9 3h6l-1 7 4 3v2H6v-2l4-3z"/></symbol>
+  <symbol id="i-chev-r" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+  <symbol id="i-chev-l" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+  <symbol id="i-chev-d" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-wifi" viewBox="0 0 24 24"><path d="M5 12.6a10 10 0 0 1 14 0M1.4 9a15 15 0 0 1 21.2 0M8.5 16.4a5 5 0 0 1 7 0M12 20h.01"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></symbol>
+  <symbol id="i-server" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="7" rx="2"/><rect x="3" y="14" width="18" height="7" rx="2"/><path d="M7 6.5h.01M7 17.5h.01"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18M8 17V11M13 17V7M18 17v-4"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v1"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></symbol>
+  <symbol id="i-building" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="1"/><path d="M9 22v-4h6v4M8 6h.01M12 6h.01M16 6h.01M8 10h.01M12 10h.01M16 10h.01M8 14h.01M12 14h.01M16 14h.01"/></symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M21 12a9 9 0 0 1-15.5 6.3L3 16M3 12a9 9 0 0 1 15.5-6.3L21 8M21 3v5h-5M3 21v-5h5"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+</svg>
+
+
+<!-- SharePoint suite bar: not part of the redesign, kept so the page reads in context -->
+<div class="suite" aria-label="SharePoint suite bar">
+  <div class="suite__waffle" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+  <div class="suite__logo">S</div>
+  <div class="suite__search"><svg class="i"><use href="#i-search"/></svg>Search this site</div>
+  <div class="suite__right"><svg class="i"><use href="#i-gear"/></svg><svg class="i"><use href="#i-help"/></svg><div class="avatar">AO</div></div>
+</div>
+
+<div class="page">
+
+<header class="site-head">
+  <div class="container site-head__row">
+    <a class="dk-logo" href="index.html" aria-label="Data Kona home">DK</a>
+    <div>
+      <div class="site-head__name">Data Kona</div>
+      <div class="site-head__sub">Your data support hub</div>
+    </div>
+    <a class="site-head__fav" href="#"><svg class="i"><use href="#i-star"/></svg><span>Add to favourites</span></a>
+  </div>
+</header>
+<nav class="site-nav" aria-label="Data Kona">
+  <div class="container site-nav__row">
+    <div class="site-nav__label">DATA KONA</div>
+    <div class="site-nav__links">
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="find-a-solution.html">Find a solution</a>
+      <a href="incidents.html">Incidents</a>
+      <a href="system-links.html" aria-current="page">System links</a>
+      <a href="tl-schedule.html">TL schedule</a>
+      <a href="documents.html">Documents</a>
+      <a href="feedback.html">Feedback</a>
+    </div>
+  </div>
+</nav>
+
+<main>
+<section class="page-hero">
+  <div class="container">
+    <div class="crumbs"><a href="index.html">Home</a><svg class="i"><use href="#i-chev-r"/></svg><span>System links</span></div>
+    <div class="page-hero__grid">
+      <div>
+        <div class="eyebrow">Tools directory</div>
+        <h1 class="display-md">Every system you need, one click away</h1>
+        <p class="lead">Search the tools you use on a call, pin the ones you open every day, and they’ll wait for you here.</p>
+      </div>
+      <div>
+        <div class="eyebrow" style="margin-bottom:12px">Your pinned tools</div>
+        <div class="pinned-row" id="pinned"></div>
+      </div>
+    </div>
+    <p class="sample-note">System names and addresses are placeholders. Replace them with the real tool list before go-live.</p>
+  </div>
+</section>
+
+<section class="page-body">
+  <div class="container with-side">
+    <aside class="side">
+      <div>
+        <h3>Categories</h3>
+        <div class="side-list" id="cats" data-group></div>
+      </div>
+      <div class="side-card">
+        <h4>Link missing or broken?</h4>
+        <p>Tell us and we’ll add or fix it within a working day.</p>
+        <a class="btn btn--secondary btn--sm" href="feedback.html?type=link">Report a link <svg class="i"><use href="#i-arrow"/></svg></a>
+      </div>
+    </aside>
+    <div>
+      <div class="toolbar">
+        <label class="field field--grow"><svg class="i"><use href="#i-search"/></svg><input id="lq" type="search" placeholder="Search tools, e.g. CRM, coverage, reports" aria-label="Search tools"></label>
+        <span class="result-count" id="lcount"></span>
+      </div>
+      <div id="groups"></div>
+      <div class="empty-inline" id="lnone" hidden>No tools match. Check the spelling, or <a href="feedback.html?type=link" style="color:var(--brand-700);font-weight:600">ask for it to be added</a>.</div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="foot__strip"></div>
+  <div class="container foot__row">
+    <div style="display:flex;align-items:center;gap:12px"><div class="dk-logo" style="width:36px;height:36px;font-size:14px">DK</div><span style="font-weight:600;color:#fff">Data Kona</span></div>
+    <nav class="foot__links" aria-label="Footer"><a href="#">Our leadership</a><a href="#">Our teams</a><a href="#">Vision and priorities</a><a href="#">Culture</a></nav>
+  </div>
+</footer>
+</div>
+
+<a class="fab" href="feedback.html"><svg class="i"><use href="#i-chat"/></svg><span>Ask Data Kona</span></a>
+
+<script>
+{
+
+  // Pressed-state groups: buttons inside [data-group] act as a single-choice set
+  document.querySelectorAll('[data-group]').forEach(function(g){
+    g.addEventListener('click',function(e){var b=e.target.closest('button');if(!b||!g.contains(b))return;
+      g.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});});
+  });
+
+  var G=[
+   ['crm','Customer & CRM','users',[['crm','Customer 360','Customer profile, accounts and interaction history.','Daily use'],['tick','Case management','Log, update and track customer cases.','Daily use'],['bill','Billing portal','Bills, payments and adjustments.','']]],
+   ['prov','Provisioning & orders','box',[['ord','Order tracker','Order status from booking to activation.','Daily use'],['act','Activation console','Activate lines, SIMs and routers.','Restricted'],['cov','Coverage checker','Fibre, 4G and 5G coverage by address.','Daily use']]],
+   ['net','Network & monitoring','pulse',[['net','Network status','Live network alarms and planned maintenance.',''],['line','Line test tool','Run line and router diagnostics remotely.','Daily use'],['map','Outage map','Areas affected by open incidents.','']]],
+   ['know','Knowledge','book',[['kb','Knowledge base','Product guides, scripts and policies.','Daily use'],['train','Training portal','Courses and product certifications.',''],['dk','Data Kona documents','Manuals and process documents on this site.','']]],
+   ['rep','Reporting','chart',[['dash','Performance dashboard','Team and personal KPIs.',''],['qa','Quality scores','Call quality evaluations.',''],['wfm','Workforce planner','Shifts, breaks and leave.','']]]];
+  var KEY='dk-pins',pins;
+  try{pins=JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){}
+  if(!Array.isArray(pins))pins=['crm','cov','kb'];
+  function save(){try{localStorage.setItem(KEY,JSON.stringify(pins))}catch(e){}}
+  var all=[];G.forEach(function(g){g[3].forEach(function(l){all.push({id:l[0],n:l[1],d:l[2],tag:l[3],g:g[0],icon:g[2]})})});
+  var cat='all';
+  document.getElementById('cats').innerHTML='<button aria-pressed="true" data-c="all">All tools<span class="n">'+all.length+'</span></button>'+G.map(function(g){return '<button aria-pressed="false" data-c="'+g[0]+'">'+g[1]+'<span class="n">'+g[3].length+'</span></button>'}).join('');
+  function pinRow(){var el=document.getElementById('pinned');
+    var L=all.filter(function(l){return pins.indexOf(l.id)>-1});
+    el.innerHTML=L.length?L.map(function(l){return '<a href="#"><svg class="i"><use href="#i-'+l.icon+'"/></svg>'+l.n+'</a>'}).join(''):'<span class="pinned-empty">Pin a tool below and it will show up here.</span>';}
+  function render(){var q=document.getElementById('lq').value.trim().toLowerCase(),n=0;
+    var html=G.filter(function(g){return cat==='all'||g[0]===cat}).map(function(g){
+      var L=all.filter(function(l){return l.g===g[0]&&(!q||(l.n+' '+l.d).toLowerCase().indexOf(q)>-1)});n+=L.length;if(!L.length)return '';
+      return '<div class="link-group"><h2><span class="feat-icon" style="width:36px;height:36px"><svg class="i"><use href="#i-'+g[2]+'"/></svg></span>'+g[1]+'</h2><div class="grid-2">'
+        +L.map(function(l){var p=pins.indexOf(l.id)>-1;return '<div class="link-card"><span class="feat-icon"><svg class="i"><use href="#i-'+l.icon+'"/></svg></span><div><h3><a href="#">'+l.n+'</a><svg class="i"><use href="#i-ext"/></svg></h3><p>'+l.d+'</p>'
+          +(l.tag?'<div class="meta"><span class="badge '+(l.tag==='Restricted'?'badge--domain':'badge--ent')+'">'+l.tag+'</span></div>':'')
+          +'</div><button class="pin" data-pin="'+l.id+'" aria-pressed="'+p+'" aria-label="'+(p?'Unpin ':'Pin ')+l.n+'"><svg class="i"><use href="#i-pin"/></svg></button></div>'}).join('')+'</div></div>';}).join('');
+    document.getElementById('groups').innerHTML=html;
+    document.getElementById('lnone').hidden=n>0;
+    document.getElementById('lcount').textContent=n+' tool'+(n===1?'':'s');}
+  document.getElementById('cats').addEventListener('click',function(e){var b=e.target.closest('button');if(b){cat=b.dataset.c;render();}});
+  document.getElementById('lq').addEventListener('input',render);
+  document.getElementById('groups').addEventListener('click',function(e){var b=e.target.closest('.pin');if(!b)return;var id=b.dataset.pin,i=pins.indexOf(id);if(i>-1)pins.splice(i,1);else pins.push(id);save();pinRow();render();});
+  pinRow();render();
+
+}
+</script>
+</body>
+</html>

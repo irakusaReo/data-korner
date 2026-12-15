@@ -1,0 +1,56 @@
+<!-- title: Data Kona · Incidents | nav: Incidents | search: The Data Kona incidents page, a live status board for data products: service health per category with 30-day bars, a searchable incident table and a side drawer with the incident timeline. Looks like a service status page on a green intranet. -->
+<section class="page-hero">
+  <div class="container">
+    <div class="crumbs"><a href="index.html">Home</a><svg class="i"><use href="#i-chev-r"/></svg><span>Incidents</span></div>
+    <div class="page-hero__grid">
+      <div>
+        <div class="eyebrow">Service status</div>
+        <h1 class="display-md">Know what’s broken before the customer tells you</h1>
+        <p class="lead">Open incidents across Home, Enterprise, Domain and cPanel products, with the latest update you can share on the call.</p>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat hero-stat--accent"><b>4</b><span>open incidents</span></div>
+        <div class="hero-stat"><b>2</b><span>investigating</span></div>
+        <div class="hero-stat"><b>6</b><span>resolved this month</span></div>
+      </div>
+    </div>
+    <p class="sample-note">Statuses, owners and timelines on this page are sample values for the design.</p>
+  </div>
+</section>
+
+<section class="page-body">
+  <div class="container">
+    <div class="sec-title"><h2>Service health, last 30 days</h2><span class="muted" style="font-size:14px">Updated 9 Oct, 10:40</span></div>
+    <div class="status-strip" id="strip"></div>
+
+    <div class="card">
+      <div class="card__head">
+        <div class="card__title">All incidents <span class="count" id="cnt">10</span></div>
+        <div class="tabs" role="group" aria-label="Status" data-group id="stf">
+          <button aria-pressed="true" data-v="open">Open</button><button aria-pressed="false" data-v="resolved">Resolved</button><button aria-pressed="false" data-v="all">All</button>
+        </div>
+        <div class="card__actions">
+          <label class="field" style="height:36px"><svg class="i"><use href="#i-search"/></svg><input id="iq" type="search" placeholder="Search incidents" aria-label="Search incidents" style="font-size:14px;width:160px"></label>
+          <select class="select" id="cat" aria-label="Category" style="height:36px;font-size:14px"><option value="">All categories</option><option>Home</option><option>Enterprise</option><option>Domain</option><option>cPanel</option></select>
+          <button class="btn btn--primary btn--sm" id="report"><svg class="i"><use href="#i-plus"/></svg>Report an incident</button>
+        </div>
+      </div>
+      <div class="table-scroll">
+      <table>
+        <colgroup><col style="width:18%"><col style="width:14%"><col style="width:28%"><col class="col-hide-sm" style="width:16%"><col style="width:14%"><col class="col-hide" style="width:10%"></colgroup>
+        <thead><tr><th>Incident</th><th>Category</th><th>Description</th><th class="col-hide-sm">Owner</th><th>Status</th><th class="col-hide">Updated</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+      </div>
+      <div class="empty-inline" id="inone" hidden style="margin:24px;border-radius:var(--r-lg)">No incidents match these filters.</div>
+      <div class="card__foot"><span id="ifoot"></span><button class="btn-icon"><svg class="i"><use href="#i-download"/></svg>Export to Excel</button></div>
+    </div>
+  </div>
+</section>
+
+<div class="drawer-back" id="dback"></div>
+<aside class="drawer" id="drawer" aria-label="Incident details" aria-hidden="true">
+  <div class="drawer__head"><div id="dhead"></div><button class="icon-btn" id="dclose" aria-label="Close"><svg class="i"><use href="#i-x"/></svg></button></div>
+  <div class="drawer__body" id="dbody"></div>
+  <div class="drawer__foot"><button class="btn btn--secondary btn--sm" id="dcopy"><svg class="i"><use href="#i-copy"/></svg>Copy customer update</button><a class="btn btn--primary btn--sm" href="find-a-solution.html">Troubleshoot <svg class="i"><use href="#i-arrow"/></svg></a></div>
+</aside>

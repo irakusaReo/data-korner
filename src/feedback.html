@@ -1,0 +1,90 @@
+<!-- title: Data Kona · Feedback | nav: Feedback | search: The Data Kona feedback page, a form for customer service agents to report a problem, suggest an improvement, report a broken link or request a document, with validation, an anonymous option and a success state, plus what happens next and recent feedback statuses. Looks like a form on a green intranet. -->
+<section class="page-hero">
+  <div class="container">
+    <div class="crumbs"><a href="index.html">Home</a><svg class="i"><use href="#i-chev-r"/></svg><span>Feedback</span></div>
+    <div class="page-hero__grid">
+      <div>
+        <div class="eyebrow">Help us improve</div>
+        <h1 class="display-md">Tell us what’s missing, broken or could be better</h1>
+        <p class="lead">Every message is read by the Data Kona team. Most get a reply within two working days.</p>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat"><b>2 days</b><span>average reply time</span></div>
+        <div class="hero-stat"><b>38</b><span>ideas shipped this year</span></div>
+        <div class="hero-stat hero-stat--accent"><b>92%</b><span>closed with an answer</span></div>
+      </div>
+    </div>
+    <p class="sample-note">Figures and recent feedback on this page are sample values for the design.</p>
+  </div>
+</section>
+
+<section class="page-body">
+  <div class="container form-grid">
+    <form class="form-card" id="fb" novalidate>
+      <div class="form-card__body" id="fbBody">
+        <div>
+          <span class="lbl">What is it about?</span>
+          <div class="type-grid">
+            <label class="type"><input type="radio" name="type" value="problem" checked><span><b>Report a problem</b><span>Something on Data Kona is wrong or not working</span></span></label>
+            <label class="type"><input type="radio" name="type" value="idea"><span><b>Suggest an idea</b><span>A feature or content that would help you</span></span></label>
+            <label class="type"><input type="radio" name="type" value="link"><span><b>Broken or missing link</b><span>A system link that doesn’t work</span></span></label>
+            <label class="type"><input type="radio" name="type" value="doc"><span><b>Request a document</b><span>A manual or process you can’t find</span></span></label>
+          </div>
+        </div>
+        <div class="two">
+          <div id="fProd">
+            <label class="lbl" for="prod">Product</label>
+            <select class="select control" id="prod" style="width:100%"><option value="">Choose a product</option><option>Not about a product</option><option>Home Fibre (FTTH)</option><option>4G for Home</option><option>5G for Home</option><option>Fibre to the Business</option><option>5G for Business</option><option>Domains &amp; Website Hosting</option><option>cPanel</option></select>
+            <div class="err">Choose a product, or “Not about a product”.</div>
+          </div>
+          <div>
+            <label class="lbl" for="page">Page or link <span class="muted" style="font-weight:400">(optional)</span></label>
+            <input class="control" id="page" placeholder="e.g. System links › Coverage checker">
+          </div>
+        </div>
+        <div id="fTitle">
+          <label class="lbl" for="title">Short title</label>
+          <input class="control" id="title" maxlength="80" placeholder="e.g. The cPanel manual link opens an old version">
+          <div class="err">Add a short title so we can find it quickly.</div>
+        </div>
+        <div id="fDesc">
+          <label class="lbl" for="desc">Tell us more</label>
+          <textarea class="control" id="desc" placeholder="What happened, what you expected, and how it affects your calls"></textarea>
+          <div class="hint" id="descHint">At least 20 characters · <span id="dc">0</span>/500</div>
+          <div class="err">Tell us a little more, at least 20 characters.</div>
+        </div>
+        <div>
+          <span class="lbl">Screenshot <span class="muted" style="font-weight:400">(optional)</span></span>
+          <label class="drop" id="drop"><input type="file" id="file" accept="image/*,.pdf" hidden><span class="feat-icon"><svg class="i"><use href="#i-upload"/></svg></span><span id="dropTxt"><b>Click to upload</b> or drag and drop<br>PNG, JPG or PDF, up to 5 MB</span></label>
+        </div>
+        <label class="toggle"><input type="checkbox" id="anon"><i></i><span><b style="display:block;font-size:15px">Send anonymously</b><span style="font-size:14px;color:var(--gray-600)">We won’t be able to reply to you</span></span></label>
+      </div>
+      <div class="form-card__foot" id="fbFoot"><button type="reset" class="btn btn--secondary">Clear</button><button type="submit" class="btn btn--primary">Send feedback <svg class="i"><use href="#i-arrow"/></svg></button></div>
+      <div class="success" id="ok">
+        <span class="feat-icon"><svg class="i"><use href="#i-check"/></svg></span>
+        <h2>Thanks, we’ve got it</h2>
+        <p id="okTxt">Your reference is FB-1043. We’ll reply within two working days.</p>
+        <button type="button" class="btn btn--secondary" id="again">Send another</button>
+      </div>
+    </form>
+
+    <aside class="side">
+      <div class="card" style="padding:24px">
+        <div class="eyebrow">What happens next</div>
+        <ol class="next-steps" style="margin-top:16px">
+          <li><i>1</i><div><b>We read it</b><span>The Data Kona team triages new feedback every morning.</span></div></li>
+          <li><i>2</i><div><b>We route it</b><span>Product and document requests go to the owner.</span></div></li>
+          <li><i>3</i><div><b>We reply</b><span>You get an update in Teams, unless you sent it anonymously.</span></div></li>
+        </ol>
+      </div>
+      <div class="card" style="padding:24px">
+        <div class="eyebrow">Recent feedback</div>
+        <ul class="fb-list" style="margin-top:8px">
+          <li><div><b>Add the 5G coverage checker to links</b><small>Idea · 3 days ago</small></div><span class="status status--fix"><span class="dot"></span>Done</span></li>
+          <li><div><b>Fibre manual shows old router</b><small>Problem · 5 days ago</small></div><span class="status status--mon"><span class="dot"></span>In review</span></li>
+          <li><div><b>cPanel reset script request</b><small>Document · 1 week ago</small></div><span class="status status--inv"><span class="dot"></span>Planned</span></li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+</section>
