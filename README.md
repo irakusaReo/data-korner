@@ -20,3 +20,8 @@ A redesign of the Data Kona SharePoint home page that uses the layout ideas from
 
 Tokens come from the DIRA PRO CSS used in the Staff Segmentation and CEE Overtime builds: brand `#35A839`, Untitled UI greys, 8 and 12px radii, Proxima Nova with an Inter fallback, semibold headings.
 The deep greens `#0F2417` and `#163322` used for the dark bands are an addition to match PACE and are not DIRA PRO tokens yet.
+
+## Links
+
+- Figma (editable, auto layout): https://www.figma.com/design/V7wh2LooyQuLjpDcT8daYh
+- Hosted preview: https://claude.ai/artifact/3Aa3W4ZMsCAnrm7gUDTJJV (private until shared from its page)
